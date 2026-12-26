@@ -1,0 +1,160 @@
+{
+ "trains": 400,
+ "rows": [
+  {
+   "rule": "Each train's own life",
+   "kind": "own",
+   "life": null,
+   "locked": 2,
+   "trains_locked": 2,
+   "issued": 12045,
+   "mean_life": 66.2
+  },
+  {
+   "rule": "14 days for all, renew late",
+   "kind": "late",
+   "life": 14,
+   "locked": 2104,
+   "trains_locked": 364,
+   "issued": 11294,
+   "mean_life": 14
+  },
+  {
+   "rule": "14 days for all, renew early",
+   "kind": "early",
+   "life": 14,
+   "locked": 770,
+   "trains_locked": 237,
+   "issued": 19690,
+   "mean_life": 14
+  },
+  {
+   "rule": "30 days for all, renew late",
+   "kind": "late",
+   "life": 30,
+   "locked": 375,
+   "trains_locked": 178,
+   "issued": 6269,
+   "mean_life": 30
+  },
+  {
+   "rule": "30 days for all, renew early",
+   "kind": "early",
+   "life": 30,
+   "locked": 252,
+   "trains_locked": 104,
+   "issued": 11294,
+   "mean_life": 30
+  },
+  {
+   "rule": "60 days for all, renew late",
+   "kind": "late",
+   "life": 60,
+   "locked": 165,
+   "trains_locked": 92,
+   "issued": 3433,
+   "mean_life": 60
+  },
+  {
+   "rule": "60 days for all, renew early",
+   "kind": "early",
+   "life": 60,
+   "locked": 117,
+   "trains_locked": 77,
+   "issued": 6269,
+   "mean_life": 60
+  },
+  {
+   "rule": "90 days for all, renew late",
+   "kind": "late",
+   "life": 90,
+   "locked": 71,
+   "trains_locked": 51,
+   "issued": 2398,
+   "mean_life": 90
+  },
+  {
+   "rule": "90 days for all, renew early",
+   "kind": "early",
+   "life": 90,
+   "locked": 27,
+   "trains_locked": 24,
+   "issued": 4405,
+   "mean_life": 90
+  },
+  {
+   "rule": "180 days for all, renew late",
+   "kind": "late",
+   "life": 180,
+   "locked": 3,
+   "trains_locked": 3,
+   "issued": 1322,
+   "mean_life": 180
+  },
+  {
+   "rule": "180 days for all, renew early",
+   "kind": "early",
+   "life": 180,
+   "locked": 0,
+   "trains_locked": 0,
+   "issued": 2398,
+   "mean_life": 180
+  },
+  {
+   "rule": "365 days for all, renew late",
+   "kind": "late",
+   "life": 365,
+   "locked": 0,
+   "trains_locked": 0,
+   "issued": 800,
+   "mean_life": 365
+  },
+  {
+   "rule": "365 days for all, renew early",
+   "kind": "early",
+   "life": 365,
+   "locked": 0,
+   "trains_locked": 0,
+   "issued": 1199,
+   "mean_life": 365
+  }
+ ],
+ "own_by_pattern": {
+  "daily": {
+   "rule": "Each train's own life",
+   "kind": "own",
+   "life": null,
+   "locked": 0,
+   "trains_locked": 0,
+   "issued": 6638,
+   "mean_life": 14
+  },
+  "regional": {
+   "rule": "Each train's own life",
+   "kind": "own",
+   "life": null,
+   "locked": 2,
+   "trains_locked": 2,
+   "issued": 3034,
+   "mean_life": 32.5
+  },
+  "long": {
+   "rule": "Each train's own life",
+   "kind": "own",
+   "life": null,
+   "locked": 0,
+   "trains_locked": 0,
+   "issued": 1795,
+   "mean_life": 50.4
+  },
+  "stored": {
+   "rule": "Each train's own life",
+   "kind": "own",
+   "life": null,
+   "locked": 0,
+   "trains_locked": 0,
+   "issued": 578,
+   "mean_life": 167.7
+  }
+ }
+}

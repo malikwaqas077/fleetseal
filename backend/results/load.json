@@ -1,0 +1,38 @@
+{
+ "people": 25,
+ "requests": 600,
+ "errors": 0,
+ "per_second": 5.9,
+ "steps": [
+  {
+   "step": "Open the fleet",
+   "typical_ms": 566,
+   "slow_ms": 768
+  },
+  {
+   "step": "Open vulnerabilities",
+   "typical_ms": 193,
+   "slow_ms": 485
+  },
+  {
+   "step": "Open releases",
+   "typical_ms": 133,
+   "slow_ms": 308
+  },
+  {
+   "step": "Open certificates",
+   "typical_ms": 717,
+   "slow_ms": 1024
+  },
+  {
+   "step": "Run an attack",
+   "typical_ms": 407,
+   "slow_ms": 534
+  },
+  {
+   "step": "Run the fleet for a week",
+   "typical_ms": 22941,
+   "slow_ms": 25766
+  }
+ ]
+}

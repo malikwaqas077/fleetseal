@@ -1,0 +1,5 @@
+services:
+  fleetseal:
+    build: .
+    ports: ["8516:8516"]
+    restart: unless-stopped

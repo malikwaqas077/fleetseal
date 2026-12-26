@@ -1,0 +1,65 @@
+{
+ "checked_on": "2026-12-26",
+ "sources": {
+  "osv": "OSV.dev Debian records for Debian:12, newest change 2026-12-26",
+  "kev": "CISA Known Exploited Vulnerabilities, version 2026.12.23",
+  "epss": "FIRST EPSS, model_version:v2026.06.15,score_date:2026-12-25T12:00:20Z"
+ },
+ "lists": [
+  {
+   "name": "Sample door computer",
+   "packages": 17,
+   "both": 466,
+   "only_ours": 0,
+   "only_osv": 0,
+   "examples": {
+    "ours": [],
+    "osv": []
+   }
+  },
+  {
+   "name": "Sample video recorder",
+   "packages": 21,
+   "both": 948,
+   "only_ours": 0,
+   "only_osv": 0,
+   "examples": {
+    "ours": [],
+    "osv": []
+   }
+  },
+  {
+   "name": "nginx:1.25-bookworm",
+   "packages": 116,
+   "both": 568,
+   "only_ours": 0,
+   "only_osv": 0,
+   "examples": {
+    "ours": [],
+    "osv": []
+   }
+  },
+  {
+   "name": "postgres:16-bookworm",
+   "packages": 99,
+   "both": 243,
+   "only_ours": 0,
+   "only_osv": 0,
+   "examples": {
+    "ours": [],
+    "osv": []
+   }
+  },
+  {
+   "name": "python:3.12-slim-bookworm",
+   "packages": 73,
+   "both": 205,
+   "only_ours": 0,
+   "only_osv": 0,
+   "examples": {
+    "ours": [],
+    "osv": []
+   }
+  }
+ ]
+}
